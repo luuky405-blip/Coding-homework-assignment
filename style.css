@@ -1,0 +1,71 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+}
+
+.khung{
+
+    width:800px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+}
+
+h1{
+
+    text-align:center;
+    color:#333;
+
+}
+
+p{
+
+    text-align:center;
+
+}
+
+button{
+
+    padding:10px 20px;
+    margin:10px;
+    cursor:pointer;
+    border:none;
+    border-radius:5px;
+    background:#2ecc71;
+    color:white;
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#27ae60;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+
+}
+
+th,td{
+
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+
+}
+
+th{
+
+    background:#3498db;
+    color:white;
+
+}
